@@ -1,0 +1,30 @@
+{
+  "volunteerRoles": [
+    {
+      "id": "event-volunteer",
+      "title": "Festival Coordinator",
+      "description": "Coordinate decorations, rituals, and logistics during religious festivals and cultural programs.",
+      "skills": ["Organization", "Teamwork", "Communication"]
+    },
+    {
+      "id": "teaching-volunteer",
+      "title": "Cultural Instructor",
+      "description": "Lead sessions on devotional singing, storytelling, or traditional dance for children and youth.",
+      "skills": ["Teaching", "Creativity", "Patience"]
+    }
+  ],
+  "jobPostings": [
+    {
+      "id": "technical-assistant",
+      "title": "Technical Assistant",
+      "description": "Assist with daily tech operations,drafting daily tech reports, and communication with Tech Team.",
+      "requirements": ["Highly proficient in computer skills", "Fluent in English/Hindi/Marathi"]
+    },
+    {
+      "id": "Offline-media-manager",
+      "title": "Offline Print Media Manager",
+      "description": "Manage temple's offline media presence, create banners, and engage with the community offline.",
+      "requirements": ["Experience with print media", "Adobe Creative Suite"]
+    }
+  ]
+}
